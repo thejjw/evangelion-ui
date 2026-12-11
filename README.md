@@ -15,9 +15,9 @@ This is a snapshot, not the upstream project. Upstream remains the source of tru
 - `registry/` — the 48 registry item manifests, including the 26 items that carry file contents and the 22 stubs whose docs say to copy markup manually.
 - `registry.json` — the upstream registry index.
 
-## What's not included
+## Coverage
 
-The registry exposes 41 component entries, but only 26 items contain file contents. For the other 22 (button, input, dialog, tooltip, and similar), the registry has no files and the docs say to copy the markup manually from each component page. Those sources are therefore not vendored here; the stubs and their upstream docs links are included so you can fetch them from the original.
+The registry lists 41 component entries. Only 26 items contain file contents, so this snapshot vendors those 49 files (the base plus the telemetry/blocks and optional post-processing shaders). The other 22 entries are registry stubs with no files: their docs describe them as styled markup on `@ui-sdk/react` primitives and point to the docs page for the markup. Those pages publish usage examples rather than implementations, so there is no additional component source to vendor. The styles for most of them are already in the base CSS (`evangelion.css` / `evangelion-themes.css`), and the stubs are included for reference.
 
 ## Usage
 
