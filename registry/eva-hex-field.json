@@ -1,0 +1,22 @@
+{
+ "name": "eva-hex-field",
+ "type": "registry:block",
+ "title": "Hex Field",
+ "description": "A live hexagonal field for anything that holds, breaks or spreads: a shield or quota holding, a zone breached, an incident spreading across a fleet. Every piece of chrome is optional.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/hex-field.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/hex-field.tsx"
+  },
+  {
+   "path": "components/evangelion/styles/evangelion-hex-field.css",
+   "type": "registry:file",
+   "target": "@components/evangelion/styles/evangelion-hex-field.css"
+  }
+ ]
+}

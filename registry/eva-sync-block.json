@@ -1,0 +1,28 @@
+{
+ "name": "eva-sync-block",
+ "type": "registry:block",
+ "title": "Sync Block",
+ "description": "A synchronization dashboard: whether several repeating or streaming signals stay in step with a reference, and when one drifts past the limit. Replicas against a primary, clocks across a fleet, audio against video, workers in a training run. Built from the parts above on one clock.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-offset-strips.json",
+  "https://www.ff.bio/r/eva-phase-plot.json",
+  "https://www.ff.bio/r/eva-scope.json",
+  "https://www.ff.bio/r/eva-stat-tile.json",
+  "https://www.ff.bio/r/eva-status-plate.json",
+  "https://www.ff.bio/r/eva-sync-model.json",
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/sync/sync-block.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/sync/sync-block.tsx"
+  },
+  {
+   "path": "components/evangelion/sync/index.ts",
+   "type": "registry:component",
+   "target": "@components/evangelion/sync/index.ts"
+  }
+ ]
+}

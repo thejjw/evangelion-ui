@@ -1,0 +1,22 @@
+{
+ "name": "eva-waveform",
+ "type": "registry:block",
+ "title": "Waveform",
+ "description": "Live dual-phase waveform with optional axis, header, readout and legend.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/waveform.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/waveform.tsx"
+  },
+  {
+   "path": "components/evangelion/styles/evangelion-waveform.css",
+   "type": "registry:file",
+   "target": "@components/evangelion/styles/evangelion-waveform.css"
+  }
+ ]
+}

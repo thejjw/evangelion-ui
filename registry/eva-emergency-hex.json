@@ -1,0 +1,22 @@
+{
+ "name": "eva-emergency-hex",
+ "type": "registry:block",
+ "title": "Emergency Hex",
+ "description": "One emergency tile: a flat-top hexagon with \u25b2, the word level across the middle, and \u25bc. The Emergency wall is built from it.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/emergency-hex.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/emergency-hex.tsx"
+  },
+  {
+   "path": "components/evangelion/styles/evangelion-emergency.css",
+   "type": "registry:file",
+   "target": "@components/evangelion/styles/evangelion-emergency.css"
+  }
+ ]
+}

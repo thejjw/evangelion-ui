@@ -1,0 +1,25 @@
+{
+ "name": "eva-progress",
+ "type": "registry:block",
+ "title": "Progress",
+ "description": "How far a task has come: an upload, a migration, a build. Determinate or indeterminate, in four tones. Label, value and box are all optional.",
+ "dependencies": [
+  "@ui-sdk/core@0.1.0-beta.24",
+  "@ui-sdk/react@0.1.0-beta.24"
+ ],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/progress.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/progress.tsx"
+  },
+  {
+   "path": "components/evangelion/styles/evangelion-meter.css",
+   "type": "registry:file",
+   "target": "@components/evangelion/styles/evangelion-meter.css"
+  }
+ ]
+}

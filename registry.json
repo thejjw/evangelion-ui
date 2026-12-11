@@ -1,0 +1,949 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry.json",
+ "name": "eva-ui",
+ "homepage": "https://www.ff.bio/ui/evangelion",
+ "items": [
+  {
+   "name": "eva-ui",
+   "type": "registry:lib",
+   "title": "EVA-UI base",
+   "description": "EvaShell, the theme context, fonts, sound cues, base tokens, primitives and theme overrides (MIT licensed). Every component installs it automatically.",
+   "dependencies": [],
+   "registryDependencies": [],
+   "docs": "MIT License. Wrap your UI in <EvaShell theme=\"original\"> (or \"modern\", \"mono\") from @/components/evangelion/shell.",
+   "files": [
+    {
+     "path": "components/evangelion/shell.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/shell.tsx"
+    },
+    {
+     "path": "components/evangelion/theme.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/theme.tsx"
+    },
+    {
+     "path": "components/evangelion/fonts.ts",
+     "type": "registry:component",
+     "target": "@components/evangelion/fonts.ts"
+    },
+    {
+     "path": "components/evangelion/sfx.ts",
+     "type": "registry:component",
+     "target": "@components/evangelion/sfx.ts"
+    },
+    {
+     "path": "components/evangelion/styles/index.ts",
+     "type": "registry:component",
+     "target": "@components/evangelion/styles/index.ts"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion.css"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-themes.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-themes.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-area-chart",
+   "type": "registry:block",
+   "title": "Area Chart",
+   "description": "Area charts in the manner of shadcn/ui's: curves, stacking, axes, legend, tooltip and a range toggle, recoloured by theme.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/area-chart.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/area-chart.tsx"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-area-chart.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-area-chart.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-chart-styles",
+   "type": "registry:lib",
+   "title": "Chart styles",
+   "description": "Shared styles for EvaBarChart and EvaLineChart.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/styles/evangelion-charts.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-charts.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-bar-chart",
+   "type": "registry:block",
+   "title": "Bar Chart",
+   "description": "Original: a leaning green energy plate with amber capsule columns and tick rulers. Modern and Mono: a shadcn bar chart card.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-area-chart.json",
+    "https://www.ff.bio/r/eva-chart-styles.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/bar-chart.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/bar-chart.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-line-chart",
+   "type": "registry:block",
+   "title": "Line Chart",
+   "description": "Original: a monitor trace on a signed amber ruler and mint rules, with red alarm boxes at the limit. Modern and Mono: a shadcn line chart card.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-area-chart.json",
+    "https://www.ff.bio/r/eva-bar-chart.json",
+    "https://www.ff.bio/r/eva-chart-styles.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/line-chart.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/line-chart.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-alert-flash",
+   "type": "registry:block",
+   "title": "Alert Flash",
+   "description": "A full-screen alarm card: a huge word scrolls through a band while chevron tapes, kanji plates and tags blink. Three looks: emergency, danger and alert.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/alert-flash.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/alert-flash.tsx"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-alert-flash.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-alert-flash.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-hex-field",
+   "type": "registry:block",
+   "title": "Hex Field",
+   "description": "A live hexagonal field for anything that holds, breaks or spreads: a shield or quota holding, a zone breached, an incident spreading across a fleet. Every piece of chrome is optional.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/hex-field.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/hex-field.tsx"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-hex-field.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-hex-field.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-connectors",
+   "type": "registry:block",
+   "title": "Connectors",
+   "description": "A wall of chevron connectors that seat and sever in order, and scrolls sideways.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/connectors.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/connectors.tsx"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-connectors.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-connectors.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-countdown",
+   "type": "registry:block",
+   "title": "Countdown",
+   "description": "7-segment timer with power and tempo controls.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/seven-seg.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/seven-seg.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-emergency-hex",
+   "type": "registry:block",
+   "title": "Emergency Hex",
+   "description": "One emergency tile: a flat-top hexagon with \u25b2, the word level across the middle, and \u25bc. The Emergency wall is built from it.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/emergency-hex.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/emergency-hex.tsx"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-emergency.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-emergency.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-emergency",
+   "type": "registry:block",
+   "title": "Emergency",
+   "description": "Full-screen alarm takeover: a flat honeycomb of Emergency Hex tiles pops on in a sweep until the screen is wall.",
+   "dependencies": [
+    "@ui-sdk/core@0.1.0-beta.24",
+    "@ui-sdk/react@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-emergency-hex.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/emergency.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/emergency.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-flow",
+   "type": "registry:block",
+   "title": "Logic Flow",
+   "description": "Pannable register-stack graph whose cells fall to a stepped red intrusion.",
+   "dependencies": [
+    "@xyflow/react@^13.0.3"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/flow.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/flow.tsx"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-flow.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-flow.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-waveform",
+   "type": "registry:block",
+   "title": "Waveform",
+   "description": "Live dual-phase waveform with optional axis, header, readout and legend.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/waveform.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/waveform.tsx"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-waveform.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-waveform.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-progress",
+   "type": "registry:block",
+   "title": "Progress",
+   "description": "How far a task has come: an upload, a migration, a build. Determinate or indeterminate, in four tones. Label, value and box are all optional.",
+   "dependencies": [
+    "@ui-sdk/core@0.1.0-beta.24",
+    "@ui-sdk/react@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/progress.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/progress.tsx"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-meter.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-meter.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-meter",
+   "type": "registry:block",
+   "title": "Meter",
+   "description": "A scalar reading in a known range, like load, disk or battery. low / high / optimum colour it the way an HTML meter does; ticks and segments are optional.",
+   "dependencies": [
+    "@ui-sdk/core@0.1.0-beta.24",
+    "@ui-sdk/react@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-progress.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/meter.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/meter.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-level-bars",
+   "type": "registry:block",
+   "title": "Level Bars",
+   "description": "Several levels side by side as segmented columns, with an optional threshold line. Columns below the threshold turn red.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-progress.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/level-bars.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/level-bars.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-sync-styles",
+   "type": "registry:lib",
+   "title": "Sync styles",
+   "description": "Shared styles for the Sync parts and Sync Block.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/styles/evangelion-sync.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-sync.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-sync-model",
+   "type": "registry:lib",
+   "title": "Sync model",
+   "description": "The shared clock and channel model behind the Sync parts and the Sync Block.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-sync-styles.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/sync/model.ts",
+     "type": "registry:component",
+     "target": "@components/evangelion/sync/model.ts"
+    }
+   ]
+  },
+  {
+   "name": "eva-stat-tile",
+   "type": "registry:block",
+   "title": "Stat Tile",
+   "description": "One labelled readout: a key, a large value with its unit and a caption under it. The tone colours the value. Every piece is optional, and it is not tied to any model.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-sync-styles.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/sync/stat-tile.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/sync/stat-tile.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-status-plate",
+   "type": "registry:block",
+   "title": "Status Plate",
+   "description": "A state badge: an outlined plate whose colour follows its tone, filled on alert. It announces changes politely, so it can sit in a header and say what the system is doing.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-sync-styles.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/sync/status-plate.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/sync/status-plate.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-phase-plot",
+   "type": "registry:block",
+   "title": "Phase Plot",
+   "description": "Phase convergence: one lead per channel bending down to its offset on a signed scale. In step, every line meets at \u00b10; out of step, they fan out past the limit band.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-sync-model.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/sync/phase-plot.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/sync/phase-plot.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-scope",
+   "type": "registry:block",
+   "title": "Scope",
+   "description": "A reference scope, triggered on the reference: a channel that keeps phase stands still on top of it, a drifting one slides sideways, a lost one tangles. An alarm plate shows while any channel is past the limit.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-sync-model.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/sync/scope.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/sync/scope.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-offset-strips",
+   "type": "registry:block",
+   "title": "Offset Strips",
+   "description": "Offset history: one strip per channel, its offset over the last seconds against the limit band, the current value and a stepped state tag. Ink past the limit turns to the alarm colour.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-sync-model.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/sync/offset-strips.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/sync/offset-strips.tsx"
+    }
+   ]
+  },
+  {
+   "name": "eva-sync-block",
+   "type": "registry:block",
+   "title": "Sync Block",
+   "description": "A synchronization dashboard: whether several repeating or streaming signals stay in step with a reference, and when one drifts past the limit. Replicas against a primary, clocks across a fleet, audio against video, workers in a training run. Built from the parts above on one clock.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-offset-strips.json",
+    "https://www.ff.bio/r/eva-phase-plot.json",
+    "https://www.ff.bio/r/eva-scope.json",
+    "https://www.ff.bio/r/eva-stat-tile.json",
+    "https://www.ff.bio/r/eva-status-plate.json",
+    "https://www.ff.bio/r/eva-sync-model.json",
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/sync/sync-block.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/sync/sync-block.tsx"
+    },
+    {
+     "path": "components/evangelion/sync/index.ts",
+     "type": "registry:component",
+     "target": "@components/evangelion/sync/index.ts"
+    }
+   ]
+  },
+  {
+   "name": "eva-system-map",
+   "type": "registry:block",
+   "title": "System Map",
+   "description": "Nodes, links and groups as slabs and bars, from the triad decision screen to a whole cluster or fleet.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/system-map.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/system-map.tsx"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-system-map.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-system-map.css"
+    }
+   ]
+  },
+  {
+   "name": "eva-post",
+   "type": "registry:lib",
+   "title": "Post-processing",
+   "description": "The optional WebGPU glow pass for the Modern and Mono themes (vgpu). Mount <EvaPostLayer /> inside EvaShell.",
+   "dependencies": [
+    "vgpu@0.6.0"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Add the WGSL loader to next.config.ts: import { wgslTurbopackRule } from \"@vgpu/wgsl/next\"; then turbopack: { rules: { \"*.wgsl\": wgslTurbopackRule({ minify: true }) } }.",
+   "devDependencies": [
+    "@vgpu/wgsl@0.6.0"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/post/post-layer.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/post/post-layer.tsx"
+    },
+    {
+     "path": "components/evangelion/post/post-engine.ts",
+     "type": "registry:component",
+     "target": "@components/evangelion/post/post-engine.ts"
+    },
+    {
+     "path": "components/evangelion/post/shaders/combine.wgsl",
+     "type": "registry:file",
+     "target": "@components/evangelion/post/shaders/combine.wgsl"
+    },
+    {
+     "path": "components/evangelion/post/shaders/down.wgsl",
+     "type": "registry:file",
+     "target": "@components/evangelion/post/shaders/down.wgsl"
+    },
+    {
+     "path": "components/evangelion/post/shaders/light.wgsl",
+     "type": "registry:file",
+     "target": "@components/evangelion/post/shaders/light.wgsl"
+    },
+    {
+     "path": "components/evangelion/post/shaders/prefilter.wgsl",
+     "type": "registry:file",
+     "target": "@components/evangelion/post/shaders/prefilter.wgsl"
+    },
+    {
+     "path": "components/evangelion/post/shaders/shade.wgsl",
+     "type": "registry:file",
+     "target": "@components/evangelion/post/shaders/shade.wgsl"
+    },
+    {
+     "path": "wgsl-env.d.ts",
+     "type": "registry:file",
+     "target": "wgsl-env.d.ts"
+    }
+   ]
+  },
+  {
+   "name": "eva-accordion",
+   "type": "registry:block",
+   "title": "Accordion",
+   "description": "Expandable stacked sections. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/accordion",
+   "files": []
+  },
+  {
+   "name": "eva-alert",
+   "type": "registry:block",
+   "title": "Alert",
+   "description": "Status and emergency banners. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/alert",
+   "files": []
+  },
+  {
+   "name": "eva-alert-dialog",
+   "type": "registry:block",
+   "title": "Alert Dialog",
+   "description": "Confirmation modal for destructive actions. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/alert-dialog",
+   "files": []
+  },
+  {
+   "name": "eva-badge",
+   "type": "registry:block",
+   "title": "Badge",
+   "description": "Status labels. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/badge",
+   "files": []
+  },
+  {
+   "name": "eva-button",
+   "type": "registry:block",
+   "title": "Button",
+   "description": "Action buttons. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/button",
+   "files": []
+  },
+  {
+   "name": "eva-card",
+   "type": "registry:block",
+   "title": "Card",
+   "description": "Episode title, monolith, and vote cards. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/card",
+   "files": []
+  },
+  {
+   "name": "eva-checkbox",
+   "type": "registry:block",
+   "title": "Checkbox",
+   "description": "Multi-select checklist switches. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/checkbox",
+   "files": []
+  },
+  {
+   "name": "eva-collapsible",
+   "type": "registry:block",
+   "title": "Collapsible",
+   "description": "Toggleable content panel. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/collapsible",
+   "files": []
+  },
+  {
+   "name": "eva-dialog",
+   "type": "registry:block",
+   "title": "Dialog",
+   "description": "Modal dialog window. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/dialog",
+   "files": []
+  },
+  {
+   "name": "eva-input",
+   "type": "registry:block",
+   "title": "Input & Textarea",
+   "description": "Text input with clear button and textarea. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/input",
+   "files": []
+  },
+  {
+   "name": "eva-popover",
+   "type": "registry:block",
+   "title": "Popover",
+   "description": "Anchored floating panel. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/popover",
+   "files": []
+  },
+  {
+   "name": "eva-radio",
+   "type": "registry:block",
+   "title": "Radio Group",
+   "description": "Single-choice option list. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/radio",
+   "files": []
+  },
+  {
+   "name": "eva-segmented-control",
+   "type": "registry:block",
+   "title": "Segmented Control",
+   "description": "Segmented mode switch. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/segmented-control",
+   "files": []
+  },
+  {
+   "name": "eva-select",
+   "type": "registry:block",
+   "title": "Select",
+   "description": "Dropdown option selector. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/select",
+   "files": []
+  },
+  {
+   "name": "eva-slider",
+   "type": "registry:block",
+   "title": "Slider",
+   "description": "Range slider control. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/slider",
+   "files": []
+  },
+  {
+   "name": "eva-switch",
+   "type": "registry:block",
+   "title": "Switch",
+   "description": "Binary toggle switch. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/switch",
+   "files": []
+  },
+  {
+   "name": "eva-tabs",
+   "type": "registry:block",
+   "title": "Tabs",
+   "description": "Tabbed view switcher. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/tabs",
+   "files": []
+  },
+  {
+   "name": "eva-table",
+   "type": "registry:block",
+   "title": "Table",
+   "description": "Tabular telemetry data. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/table",
+   "files": []
+  },
+  {
+   "name": "eva-toast",
+   "type": "registry:block",
+   "title": "Toast",
+   "description": "Dismissible notification banners. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/toast",
+   "files": []
+  },
+  {
+   "name": "eva-toggle-group",
+   "type": "registry:block",
+   "title": "Toggle Group",
+   "description": "Multi-select toggle buttons. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/toggle-group",
+   "files": []
+  },
+  {
+   "name": "eva-tooltip",
+   "type": "registry:block",
+   "title": "Tooltip",
+   "description": "Hover and focus label. Styled markup on @ui-sdk/react primitives; the styles come with eva-ui. Copy the markup from the docs page.",
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.24",
+    "@ui-sdk/core@0.1.0-beta.24"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "docs": "Copy the markup from https://www.ff.bio/ui/evangelion/components/tooltip",
+   "files": []
+  },
+  {
+   "name": "eva-all",
+   "type": "registry:block",
+   "title": "Every EVA-UI component",
+   "description": "All components and blocks, without the optional post-processing pass.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-area-chart.json",
+    "https://www.ff.bio/r/eva-chart-styles.json",
+    "https://www.ff.bio/r/eva-bar-chart.json",
+    "https://www.ff.bio/r/eva-line-chart.json",
+    "https://www.ff.bio/r/eva-alert-flash.json",
+    "https://www.ff.bio/r/eva-hex-field.json",
+    "https://www.ff.bio/r/eva-connectors.json",
+    "https://www.ff.bio/r/eva-countdown.json",
+    "https://www.ff.bio/r/eva-emergency-hex.json",
+    "https://www.ff.bio/r/eva-emergency.json",
+    "https://www.ff.bio/r/eva-flow.json",
+    "https://www.ff.bio/r/eva-waveform.json",
+    "https://www.ff.bio/r/eva-progress.json",
+    "https://www.ff.bio/r/eva-meter.json",
+    "https://www.ff.bio/r/eva-level-bars.json",
+    "https://www.ff.bio/r/eva-sync-styles.json",
+    "https://www.ff.bio/r/eva-sync-model.json",
+    "https://www.ff.bio/r/eva-stat-tile.json",
+    "https://www.ff.bio/r/eva-status-plate.json",
+    "https://www.ff.bio/r/eva-phase-plot.json",
+    "https://www.ff.bio/r/eva-scope.json",
+    "https://www.ff.bio/r/eva-offset-strips.json",
+    "https://www.ff.bio/r/eva-sync-block.json",
+    "https://www.ff.bio/r/eva-system-map.json"
+   ],
+   "files": []
+  }
+ ]
+}

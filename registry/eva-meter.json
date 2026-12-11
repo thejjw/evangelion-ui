@@ -1,0 +1,21 @@
+{
+ "name": "eva-meter",
+ "type": "registry:block",
+ "title": "Meter",
+ "description": "A scalar reading in a known range, like load, disk or battery. low / high / optimum colour it the way an HTML meter does; ticks and segments are optional.",
+ "dependencies": [
+  "@ui-sdk/core@0.1.0-beta.24",
+  "@ui-sdk/react@0.1.0-beta.24"
+ ],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-progress.json",
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/meter.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/meter.tsx"
+  }
+ ]
+}

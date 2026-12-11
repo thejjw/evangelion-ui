@@ -1,0 +1,18 @@
+{
+ "name": "eva-offset-strips",
+ "type": "registry:block",
+ "title": "Offset Strips",
+ "description": "Offset history: one strip per channel, its offset over the last seconds against the limit band, the current value and a stepped state tag. Ink past the limit turns to the alarm colour.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-sync-model.json",
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/sync/offset-strips.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/sync/offset-strips.tsx"
+  }
+ ]
+}

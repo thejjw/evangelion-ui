@@ -1,0 +1,19 @@
+{
+ "name": "eva-bar-chart",
+ "type": "registry:block",
+ "title": "Bar Chart",
+ "description": "Original: a leaning green energy plate with amber capsule columns and tick rulers. Modern and Mono: a shadcn bar chart card.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-area-chart.json",
+  "https://www.ff.bio/r/eva-chart-styles.json",
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/bar-chart.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/bar-chart.tsx"
+  }
+ ]
+}

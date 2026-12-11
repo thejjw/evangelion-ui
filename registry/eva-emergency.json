@@ -1,0 +1,21 @@
+{
+ "name": "eva-emergency",
+ "type": "registry:block",
+ "title": "Emergency",
+ "description": "Full-screen alarm takeover: a flat honeycomb of Emergency Hex tiles pops on in a sweep until the screen is wall.",
+ "dependencies": [
+  "@ui-sdk/core@0.1.0-beta.24",
+  "@ui-sdk/react@0.1.0-beta.24"
+ ],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-emergency-hex.json",
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/emergency.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/emergency.tsx"
+  }
+ ]
+}

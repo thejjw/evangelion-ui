@@ -1,0 +1,18 @@
+{
+ "name": "eva-phase-plot",
+ "type": "registry:block",
+ "title": "Phase Plot",
+ "description": "Phase convergence: one lead per channel bending down to its offset on a signed scale. In step, every line meets at \u00b10; out of step, they fan out past the limit band.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-sync-model.json",
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/sync/phase-plot.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/sync/phase-plot.tsx"
+  }
+ ]
+}

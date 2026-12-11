@@ -1,0 +1,18 @@
+{
+ "name": "eva-status-plate",
+ "type": "registry:block",
+ "title": "Status Plate",
+ "description": "A state badge: an outlined plate whose colour follows its tone, filled on alert. It announces changes politely, so it can sit in a header and say what the system is doing.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-sync-styles.json",
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/sync/status-plate.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/sync/status-plate.tsx"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "eva-countdown",
+ "type": "registry:block",
+ "title": "Countdown",
+ "description": "7-segment timer with power and tempo controls.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/seven-seg.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/seven-seg.tsx"
+  }
+ ]
+}

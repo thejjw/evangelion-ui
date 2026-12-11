@@ -1,0 +1,18 @@
+{
+ "name": "eva-scope",
+ "type": "registry:block",
+ "title": "Scope",
+ "description": "A reference scope, triggered on the reference: a channel that keeps phase stands still on top of it, a drifting one slides sideways, a lost one tangles. An alarm plate shows while any channel is past the limit.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-sync-model.json",
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/sync/scope.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/sync/scope.tsx"
+  }
+ ]
+}

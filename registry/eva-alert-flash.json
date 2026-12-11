@@ -1,0 +1,22 @@
+{
+ "name": "eva-alert-flash",
+ "type": "registry:block",
+ "title": "Alert Flash",
+ "description": "A full-screen alarm card: a huge word scrolls through a band while chevron tapes, kanji plates and tags blink. Three looks: emergency, danger and alert.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/alert-flash.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/alert-flash.tsx"
+  },
+  {
+   "path": "components/evangelion/styles/evangelion-alert-flash.css",
+   "type": "registry:file",
+   "target": "@components/evangelion/styles/evangelion-alert-flash.css"
+  }
+ ]
+}

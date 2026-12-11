@@ -1,0 +1,24 @@
+{
+ "name": "eva-flow",
+ "type": "registry:block",
+ "title": "Logic Flow",
+ "description": "Pannable register-stack graph whose cells fall to a stepped red intrusion.",
+ "dependencies": [
+  "@xyflow/react@^13.0.3"
+ ],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/flow.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/flow.tsx"
+  },
+  {
+   "path": "components/evangelion/styles/evangelion-flow.css",
+   "type": "registry:file",
+   "target": "@components/evangelion/styles/evangelion-flow.css"
+  }
+ ]
+}

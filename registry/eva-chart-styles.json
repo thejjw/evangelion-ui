@@ -1,0 +1,17 @@
+{
+ "name": "eva-chart-styles",
+ "type": "registry:lib",
+ "title": "Chart styles",
+ "description": "Shared styles for EvaBarChart and EvaLineChart.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/styles/evangelion-charts.css",
+   "type": "registry:file",
+   "target": "@components/evangelion/styles/evangelion-charts.css"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "name": "eva-system-map",
+ "type": "registry:block",
+ "title": "System Map",
+ "description": "Nodes, links and groups as slabs and bars, from the triad decision screen to a whole cluster or fleet.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/system-map.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/system-map.tsx"
+  },
+  {
+   "path": "components/evangelion/styles/evangelion-system-map.css",
+   "type": "registry:file",
+   "target": "@components/evangelion/styles/evangelion-system-map.css"
+  }
+ ]
+}

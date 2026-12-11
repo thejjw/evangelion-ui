@@ -1,0 +1,20 @@
+{
+ "name": "eva-line-chart",
+ "type": "registry:block",
+ "title": "Line Chart",
+ "description": "Original: a monitor trace on a signed amber ruler and mint rules, with red alarm boxes at the limit. Modern and Mono: a shadcn line chart card.",
+ "dependencies": [],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-area-chart.json",
+  "https://www.ff.bio/r/eva-bar-chart.json",
+  "https://www.ff.bio/r/eva-chart-styles.json",
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/line-chart.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/line-chart.tsx"
+  }
+ ]
+}
