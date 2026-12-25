@@ -23,6 +23,8 @@ The registry lists 42 component entries. Only 27 items contain file contents, so
 
 This is a source snapshot, not a published npm package. To use it, install the `@ui-sdk/*` primitives listed in `package.json`, drop `components/evangelion/` next to your app, and wrap your UI in `EvaShell` (see the upstream docs for theming and install commands).
 
+`package.json` pins `three` and `@types/three` to 0.188.0 instead of the 0.170.0 in the upstream manifests, because `vgpu@0.6.0` has a peer range of `three >=0.180.0 <0.200.0` and npm refuses to install the upstream pair. The manifests in `registry/` are left as upstream publishes them.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). The MIT license covers the code; it does not grant trademark or other rights in the Evangelion franchise.
