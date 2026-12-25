@@ -54,6 +54,7 @@
 }
 /* analogue softness: the phosphor never draws a perfectly hard edge */
 .eu-flow .react-flow__viewport { filter: blur(0.35px); }
+.eu-shell[data-fui] .eu-flow .react-flow__viewport { filter: none; }
 .eu-flow-gutter,
 .eu-flow-column {
   position: absolute;

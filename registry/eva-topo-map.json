@@ -1,0 +1,29 @@
+{
+ "name": "eva-topo-map",
+ "type": "registry:block",
+ "title": "Topographic Map",
+ "description": "Interactive 3D topographic contour map built with Three.js. Supports elevation tiles, procedural terrain, 2D matrices, markers, spikes, zones, and stacked layers.",
+ "dependencies": [
+  "@ui-sdk/core@0.1.0-beta.24",
+  "@ui-sdk/react@0.1.0-beta.24",
+  "three@0.170.0"
+ ],
+ "registryDependencies": [
+  "https://www.ff.bio/r/eva-ui.json"
+ ],
+ "files": [
+  {
+   "path": "components/evangelion/topo-map.tsx",
+   "type": "registry:component",
+   "target": "@components/evangelion/topo-map.tsx"
+  },
+  {
+   "path": "components/evangelion/styles/evangelion-topo-map.css",
+   "type": "registry:file",
+   "target": "@components/evangelion/styles/evangelion-topo-map.css"
+  }
+ ],
+ "devDependencies": [
+  "@types/three@0.170.0"
+ ]
+}

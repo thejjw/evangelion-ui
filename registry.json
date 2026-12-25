@@ -33,6 +33,11 @@
      "target": "@components/evangelion/sfx.ts"
     },
     {
+     "path": "components/evangelion/post-sync.ts",
+     "type": "registry:component",
+     "target": "@components/evangelion/post-sync.ts"
+    },
+    {
      "path": "components/evangelion/styles/index.ts",
      "type": "registry:component",
      "target": "@components/evangelion/styles/index.ts"
@@ -539,6 +544,35 @@
    ]
   },
   {
+   "name": "eva-topo-map",
+   "type": "registry:block",
+   "title": "Topographic Map",
+   "description": "Interactive 3D topographic contour map built with Three.js. Supports elevation tiles, procedural terrain, 2D matrices, markers, spikes, zones, and stacked layers.",
+   "dependencies": [
+    "@ui-sdk/core@0.1.0-beta.24",
+    "@ui-sdk/react@0.1.0-beta.24",
+    "three@0.170.0"
+   ],
+   "registryDependencies": [
+    "https://www.ff.bio/r/eva-ui.json"
+   ],
+   "devDependencies": [
+    "@types/three@0.170.0"
+   ],
+   "files": [
+    {
+     "path": "components/evangelion/topo-map.tsx",
+     "type": "registry:component",
+     "target": "@components/evangelion/topo-map.tsx"
+    },
+    {
+     "path": "components/evangelion/styles/evangelion-topo-map.css",
+     "type": "registry:file",
+     "target": "@components/evangelion/styles/evangelion-topo-map.css"
+    }
+   ]
+  },
+  {
    "name": "eva-post",
    "type": "registry:lib",
    "title": "Post-processing",
@@ -565,6 +599,11 @@
      "target": "@components/evangelion/post/post-engine.ts"
     },
     {
+     "path": "components/evangelion/post/shaders/canvas-prefilter.wgsl",
+     "type": "registry:file",
+     "target": "@components/evangelion/post/shaders/canvas-prefilter.wgsl"
+    },
+    {
      "path": "components/evangelion/post/shaders/combine.wgsl",
      "type": "registry:file",
      "target": "@components/evangelion/post/shaders/combine.wgsl"
@@ -583,11 +622,6 @@
      "path": "components/evangelion/post/shaders/prefilter.wgsl",
      "type": "registry:file",
      "target": "@components/evangelion/post/shaders/prefilter.wgsl"
-    },
-    {
-     "path": "components/evangelion/post/shaders/shade.wgsl",
-     "type": "registry:file",
-     "target": "@components/evangelion/post/shaders/shade.wgsl"
     },
     {
      "path": "wgsl-env.d.ts",
@@ -941,7 +975,8 @@
     "https://www.ff.bio/r/eva-scope.json",
     "https://www.ff.bio/r/eva-offset-strips.json",
     "https://www.ff.bio/r/eva-sync-block.json",
-    "https://www.ff.bio/r/eva-system-map.json"
+    "https://www.ff.bio/r/eva-system-map.json",
+    "https://www.ff.bio/r/eva-topo-map.json"
    ],
    "files": []
   }

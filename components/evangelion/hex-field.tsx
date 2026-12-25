@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
+import { markBloomCanvasDirty, registerBloomCanvas } from "./post-sync";
 import { FIELD_SKIN, useEvaTheme } from "./theme";
 import "./styles/evangelion-hex-field.css";
 
@@ -162,11 +163,30 @@ export function EvaHexField({
 
     let visible = true;
     let raf = 0;
+    let cachedW = Math.max(200, Math.floor(canvas.clientWidth || wrap.clientWidth || 320));
+    let cachedH = Math.max(180, Math.floor(canvas.clientHeight || wrap.clientHeight || 220));
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const startLoop = () => {
+      if (reducedMotion || !visible || document.hidden || raf) return;
+      raf = window.requestAnimationFrame(tick);
+    };
+    const stopLoop = () => {
+      if (raf) {
+        window.cancelAnimationFrame(raf);
+        raf = 0;
+      }
+    };
 
     const io = new IntersectionObserver(
       (entries) => {
         visible = entries[0]?.isIntersecting ?? true;
+        if (visible) {
+          draw(performance.now());
+          startLoop();
+        } else {
+          stopLoop();
+        }
       },
       { threshold: 0.05 },
     );
@@ -264,9 +284,8 @@ export function EvaHexField({
     };
 
     const draw = (now: number) => {
-      const rect = canvas.getBoundingClientRect();
-      const w = Math.max(200, Math.floor(rect.width));
-      const h = Math.max(180, Math.floor(rect.height));
+      const w = cachedW;
+      const h = cachedH;
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
       if (canvas.width !== w * dpr || canvas.height !== h * dpr) {
@@ -305,6 +324,7 @@ export function EvaHexField({
           reach = clamp01(curve(clock.t));
         }
         drawSpread(w, h, t, reach, skin);
+        markBloomCanvasDirty(canvas);
         return;
       }
 
@@ -491,29 +511,43 @@ export function EvaHexField({
       for (let y = 0; y < h; y += 3) {
         ctx.fillRect(0, y, w, 1);
       }
+      markBloomCanvasDirty(canvas);
     };
 
     const tick = (now: number) => {
-      if (visible && !document.hidden) {
-        draw(now);
-      }
+      raf = 0;
+      if (!visible || document.hidden) return;
+      draw(now);
       if (!reducedMotion) {
         raf = window.requestAnimationFrame(tick);
       }
     };
 
+    const onVis = () => {
+      if (document.hidden) stopLoop();
+      else {
+        draw(performance.now());
+        startLoop();
+      }
+    };
+    document.addEventListener("visibilitychange", onVis);
+
+    const unregBloom = registerBloomCanvas(canvas, () => draw(performance.now()));
+
     draw(performance.now());
-    if (!reducedMotion) {
-      raf = window.requestAnimationFrame(tick);
-    }
+    startLoop();
 
     const ro = new ResizeObserver(() => {
+      cachedW = Math.max(200, Math.floor(canvas.clientWidth || wrap.clientWidth || 320));
+      cachedH = Math.max(180, Math.floor(canvas.clientHeight || wrap.clientHeight || 220));
       draw(performance.now());
     });
     ro.observe(wrap);
 
     return () => {
-      window.cancelAnimationFrame(raf);
+      stopLoop();
+      unregBloom();
+      document.removeEventListener("visibilitychange", onVis);
       io.disconnect();
       ro.disconnect();
     };

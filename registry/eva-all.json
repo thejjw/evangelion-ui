@@ -28,7 +28,8 @@
   "https://www.ff.bio/r/eva-scope.json",
   "https://www.ff.bio/r/eva-offset-strips.json",
   "https://www.ff.bio/r/eva-sync-block.json",
-  "https://www.ff.bio/r/eva-system-map.json"
+  "https://www.ff.bio/r/eva-system-map.json",
+  "https://www.ff.bio/r/eva-topo-map.json"
  ],
  "files": []
 }

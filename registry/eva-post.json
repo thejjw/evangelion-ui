@@ -9,10 +9,6 @@
  "registryDependencies": [
   "https://www.ff.bio/r/eva-ui.json"
  ],
- "docs": "Add the WGSL loader to next.config.ts: import { wgslTurbopackRule } from \"@vgpu/wgsl/next\"; then turbopack: { rules: { \"*.wgsl\": wgslTurbopackRule({ minify: true }) } }.",
- "devDependencies": [
-  "@vgpu/wgsl@0.6.0"
- ],
  "files": [
   {
    "path": "components/evangelion/post/post-layer.tsx",
@@ -23,6 +19,11 @@
    "path": "components/evangelion/post/post-engine.ts",
    "type": "registry:component",
    "target": "@components/evangelion/post/post-engine.ts"
+  },
+  {
+   "path": "components/evangelion/post/shaders/canvas-prefilter.wgsl",
+   "type": "registry:file",
+   "target": "@components/evangelion/post/shaders/canvas-prefilter.wgsl"
   },
   {
    "path": "components/evangelion/post/shaders/combine.wgsl",
@@ -45,14 +46,13 @@
    "target": "@components/evangelion/post/shaders/prefilter.wgsl"
   },
   {
-   "path": "components/evangelion/post/shaders/shade.wgsl",
-   "type": "registry:file",
-   "target": "@components/evangelion/post/shaders/shade.wgsl"
-  },
-  {
    "path": "wgsl-env.d.ts",
    "type": "registry:file",
    "target": "wgsl-env.d.ts"
   }
+ ],
+ "docs": "Add the WGSL loader to next.config.ts: import { wgslTurbopackRule } from \"@vgpu/wgsl/next\"; then turbopack: { rules: { \"*.wgsl\": wgslTurbopackRule({ minify: true }) } }.",
+ "devDependencies": [
+  "@vgpu/wgsl@0.6.0"
  ]
 }

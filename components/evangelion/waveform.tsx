@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
+import { markBloomCanvasDirty, registerBloomCanvas } from "./post-sync";
 import { HARMONICS_SKIN, useEvaTheme, type HarmonicsSkin } from "./theme";
 import "./styles/evangelion-waveform.css";
 
@@ -331,6 +332,7 @@ export function EvaWaveform({
         }
       }
       ctx.restore();
+      markBloomCanvasDirty(canvas);
     };
 
     const moving = () => !reduced && !propsRef.current.paused && propsRef.current.speed !== 0;
@@ -399,9 +401,12 @@ export function EvaWaveform({
     };
     document.addEventListener("visibilitychange", onVis);
 
+    const unregBloom = registerBloomCanvas(canvas, () => paint(elapsed));
+
     start();
     return () => {
       stop();
+      unregBloom();
       restyleRef.current = () => {};
       io.disconnect();
       ro.disconnect();

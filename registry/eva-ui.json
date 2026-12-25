@@ -5,7 +5,6 @@
  "description": "EvaShell, the theme context, fonts, sound cues, base tokens, primitives and theme overrides (MIT licensed). Every component installs it automatically.",
  "dependencies": [],
  "registryDependencies": [],
- "docs": "MIT License. Wrap your UI in <EvaShell theme=\"original\"> (or \"modern\", \"mono\") from @/components/evangelion/shell.",
  "files": [
   {
    "path": "components/evangelion/shell.tsx",
@@ -28,6 +27,11 @@
    "target": "@components/evangelion/sfx.ts"
   },
   {
+   "path": "components/evangelion/post-sync.ts",
+   "type": "registry:component",
+   "target": "@components/evangelion/post-sync.ts"
+  },
+  {
    "path": "components/evangelion/styles/index.ts",
    "type": "registry:component",
    "target": "@components/evangelion/styles/index.ts"
@@ -42,5 +46,6 @@
    "type": "registry:file",
    "target": "@components/evangelion/styles/evangelion-themes.css"
   }
- ]
+ ],
+ "docs": "MIT License. Wrap your UI in <EvaShell theme=\"original\"> (or \"modern\", \"mono\") from @/components/evangelion/shell."
 }

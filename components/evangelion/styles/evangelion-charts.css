@@ -397,11 +397,8 @@
 .eu-shell[data-theme="mono"] .eu-bc-bar[data-tone="blue"] { --tone: #474747; }
 .eu-shell[data-theme="mono"] .eu-bc-bar[data-level="warn"] { --tone: #c8c8c8; }
 .eu-shell[data-theme="mono"] .eu-bc-bar[data-level="alert"] { --tone: #ffffff; }
-/* mono: the Original glows are tinted drop-shadows; strip their hue so the
-   chart keeps its glow and stays at zero chroma */
-.eu-shell[data-theme="mono"] :is(.eu-bc, .eu-lc) svg {
-  filter: grayscale(1);
-}
+/* Mono overrides all chart series tokens to pure greys directly, avoiding an
+   expensive offscreen grayscale filter surface on every SVG chart. */
 .eu-shell[data-fui] .eu-bc .eu-bc-bar {
   fill: var(--tone);
   transform-box: fill-box;
